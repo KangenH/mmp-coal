@@ -1,0 +1,38 @@
+
+# mmp-coal: Reduced-Order Model for Warm-Rain Microphysics with Monotonic Mass Partition Scheme
+
+`mmp-coal` is a machine-learning–based emulator of warm-rain microphysics implemented in PyTorch.
+The current version is trained on Spectral Bin Microphysics (SBM) data and models only the collision–coalescence process.
+
+
+## Prerequisites
+
+Required Python packages: `numpy`, `torch`, `xarray`, `matplotlib`
+
+
+## Project structure
+
+```
+mmp-coal/
+├── dataset/     # Dataset files available on Zenodo
+│   ├── dataset_test.nc
+│   ├── dataset_test_coal_30s.nc
+│   ├── dataset_training.nc
+│   └── dataset_training_coal_30s.nc
+├── models/      # Pre-trained models
+│   ├── ae_{dim}{embedding}.pth                 # Autoencoders
+│   └── emul_{dim}{embedding}_{processor}.pth   # Full ROMs
+├── mmpcoal/     # Source code
+│   └── *.py
+├── scratch/     # Directory for user-trained models
+├── demo.ipynb   # Simple demonstration (Jupyter notebook)
+├── LICENSE
+└── README.md
+```
+
+The dataset files can be downloaded from: [Dataset for monotonic mass partition Scheme (collision-coalescence only)](https://doi.org/10.5281/zenodo.17816059)
+
+
+## Licence
+
+This project is licensed under the MIT License.
