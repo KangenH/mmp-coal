@@ -33,6 +33,11 @@ mmp-coal/
 The dataset files can be downloaded from: [Dataset for monotonic mass partition Scheme (collision-coalescence only)](https://doi.org/10.5281/zenodo.17816059)
 
 
+## References
+
+- Huang, K.-E., Wang, M., Rosenfeld, D., & Zhu, Y. (2025). Exploring advectable latent representations for droplet size distributions with physics‐informed autoencoders. *Journal of Advances in Modeling Earth Systems, 17*(9), 1-24. doi: [10.1029/2024MS004821](https://doi.org/10.1029/2024MS004821)
+
+
 ## Licence
 
 This project is licensed under the MIT License.
