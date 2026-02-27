@@ -34,7 +34,7 @@ The dataset files can be downloaded from: [Dataset for monotonic mass partition 
 
 
 ## References
-
+- Huang, K.-E., Wang, M., Stier, P., Biscoff, T., Reichelt, T., Zhu, Y. & Rosenfeld, D. (2026) Physics-Constrained Reduced-Order Modeling of Collision-Coalescence with Advectable Embeddings: Monotonic Mass Partition Scheme. ESS Open Archive. doi:[10.22541/essoar.177046617.70989390/v1](https://doi.org/10.22541/essoar.177046617.70989390/v1)
 - Huang, K.-E., Wang, M., Rosenfeld, D., & Zhu, Y. (2025). Exploring advectable latent representations for droplet size distributions with physics‐informed autoencoders. *Journal of Advances in Modeling Earth Systems, 17*(9), 1-24. doi: [10.1029/2024MS004821](https://doi.org/10.1029/2024MS004821)
 
 
