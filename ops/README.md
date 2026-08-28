@@ -18,7 +18,7 @@ From PowerShell in the repository root:
 .\ops\invoke-mh8-pipeline.ps1
 ```
 
-The default command executes `demo.ipynb` with `/opt/conda/bin/python -m jupyter nbconvert`. The absolute Python path is intentional because non-interactive SSH sessions do not load the interactive Conda environment. Downloaded files are written under `.mh8-results/<run-id>/` and include:
+The default command executes `demo.ipynb` with the repository's small `nbclient` runner. This avoids importing `nbconvert` and its optional HTML dependencies. The absolute `/opt/conda/bin/python` path is intentional because non-interactive SSH sessions do not load the interactive Conda environment. Downloaded files are written under `.mh8-results/<run-id>/` and include:
 
 - `executed.ipynb`
 - `run.log`
@@ -48,3 +48,5 @@ Use `-SkipGitHubPush` only when intentionally testing a local commit that has no
 ```
 
 SSH may request a password for preparation, upload, execution, and download when the server enforces password authentication.
+
+Git uploads explicitly use Windows OpenSSH so they share the key already unlocked in the Windows `ssh-agent`.

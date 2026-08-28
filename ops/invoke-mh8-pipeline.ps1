@@ -2,7 +2,7 @@
 param(
     [string]$SshHost = 'mh8',
     [string]$RemoteBase = '/home/hke/work/project/mlsbm/mmp-coal-pipeline',
-    [string]$Command = '/opt/conda/bin/python -m jupyter nbconvert --to notebook --execute demo.ipynb --output executed.ipynb --output-dir "$MMP_RESULT_DIR" --ExecutePreprocessor.timeout=-1',
+    [string]$Command = '/opt/conda/bin/python ops/execute_notebook.py demo.ipynb "$MMP_RESULT_DIR/executed.ipynb"',
     [string]$LocalResults = '.mh8-results',
     [switch]$SkipGitHubPush
 )
@@ -77,7 +77,7 @@ fi
     Invoke-Native ssh @($SshHost, "echo '$prepareEncoded' | base64 -d | bash")
 
     Write-Host '[4/7] Uploading the exact local commit...'
-    Invoke-Native git @('push', '--force', "$SshHost`:$remoteBare", "$commit`:$remoteRef")
+    Invoke-Native git @('-c', 'core.sshCommand=C:/Windows/System32/OpenSSH/ssh.exe', 'push', '--force', "$SshHost`:$remoteBare", "$commit`:$remoteRef")
 
     $commandEncoded = ConvertTo-Base64Utf8 $Command
     $remoteScript = @"
