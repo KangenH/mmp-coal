@@ -1,3 +1,4 @@
 .ipynb_checkpoints
 __pycache__
 .mh8-results/
+dataset/dataset_*.nc
